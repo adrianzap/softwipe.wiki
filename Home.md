@@ -6,6 +6,6 @@ This tool is a follow-up to our work on code quality in the field of Bioinformat
 
 # Contents
 
-* [Installation] (https://github.com/adrianzap/softwipe/wiki/Installation)
-* [Usage] (https://github.com/adrianzap/softwipe/wiki/Usage)
-* [Code score comparison] (https://github.com/adrianzap/softwipe/wiki/Code-score-comparison)
+* [Installation](https://github.com/adrianzap/softwipe/wiki/Installation)
+* [Usage](https://github.com/adrianzap/softwipe/wiki/Usage)
+* [Code score comparison](https://github.com/adrianzap/softwipe/wiki/Code-score-comparison)
