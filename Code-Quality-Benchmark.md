@@ -23,6 +23,5 @@ Softwipe scores for each category are assigned such that the "best" program in e
 | ms             | 4.1     | 6.4                    | 0          | 0        | 3.1        | 7.8                   | 7.1             | 8.8    | 0       |
 | indelible      | 2.4     | 0                      | 0          | 4.7      | 0          | 3.7                   | 3.2             | 7.6    | 0       |
 
-# Scoring categories 
-
+## Scoring categories  
 TODO Adrian
