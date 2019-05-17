@@ -1,4 +1,4 @@
-# Code score comparison
+
 
 Here, we have run softwipe on a variety of programs, most of which are bioinformatics tools. You will find a table containing their scores below. Note that this is still subject to change.
 
