@@ -1,9 +1,9 @@
 
 
-To generate a benchmark, we have executde softwipe on a collection of programs, most of which are bioinformatics tools from the area of evolutionary biology. Some of the below tools (genesis, raxml-ng, repeatscounter, hyperphylo) have been developed in our 
+To generate a benchmark, we have executed softwipe on a collection of programs, most of which are bioinformatics tools from the area of evolutionary biology. Some of the below tools (genesis, raxml-ng, repeatscounter, hyperphylo) have been developed in our 
 [lab](http://www.exelixis-lab.org/). You will find a table containing the code quality scores below. Note that this is subject to change as we are refining our criteria and including more tools. 
 
-Softwipe scores for each category are assigned such that the "best" program in each category obtains a 10 out of 10 score, and the "worst" program in each category is assigned a 0 out of 10 score. All code quality categories use relative scores. For instance, we calculate the number of compiler warnings per total Lines Of Code (LOC). Hence, we can use those relative scores to compare and rank the different programs in our benchmark. The overall score that is used for our ranking is simply then average over all score categories. You can find a detailed description of the scoring categories and the tools included in our benchmark below. 
+Softwipe scores for each category are assigned such that the "best" program in each category obtains a 10 out of 10 score, and the "worst" program in each category is assigned a 0 out of 10 score. All code quality categories use relative scores. For instance, we calculate the number of compiler warnings per total Lines Of Code (LOC). Hence, we can use those relative scores to compare and rank the different programs in our benchmark. The overall score that is used for our ranking is simply the average over all score categories. You can find a detailed description of the scoring categories and the tools included in our benchmark below. 
 
 | program        | overall | compiler_and_sanitizer | assertions | cppcheck | clang_tidy | cyclomatic_complexity | lizard_warnings | unique | kwstyle |
 |----------------|---------|------------------------|------------|----------|------------|-----------------------|-----------------|--------|---------|
@@ -29,10 +29,17 @@ Softwipe scores for each category are assigned such that the "best" program in e
 * `ms` population genetics simulations [paper](https://academic.oup.com/bioinformatics/article/18/2/337/225783)
 * `mafft` multiple sequence alignment [paper](https://academic.oup.com/mbe/article/30/4/772/1073398)
 * `mrbayes` Bayesian phylogenetic inference [paper](https://academic.oup.com/sysbio/article/61/3/539/1674894)
-* `bpp` multispecies coalescent analyses [paper](https://academic.oup.com/mbe/article/35/10/2585/5057515) **TODO Adrian: have you used the latest version of bpp, i.e., the one described in the paper I link to?** 
+* `bpp` multispecies coalescent analyses [paper](https://academic.oup.com/mbe/article/35/10/2585/5057515) Currently, we use bpp 3.4 for this benchmark.
 * `tcoffee` multiple sequence alignment [paper](https://www.sciencedirect.com/science/article/pii/S0022283600940427)
 * `prank` multiple sequence alignment [paper](https://science.sciencemag.org/content/320/5883/1632)
 
-## Scoring categories  
-**TODO Adrian, briefly explain  every scoring category**
-* **cyclomatic complexity**: The cyclomatic complexity is a software metric to quantify the complexity/modularity of a program. See full Wikipedia article [here](https://en.wikipedia.org/wiki/Cyclomatic_complexity). We use the **TODO ADRIAN XY** tool to assess the cyclomatic complexity of our benchmark tools. Keep in mind that the tools are rated relative to each other regarding their cyclomatic complexity, that is, we do not use any explicit cyclomatic complexity cutoffs (typically 10 or 15) to determine if a program is badly or well structured. 
+## Scoring categories
+
+* **compiler and sanitizer**: Here, we compile each benchmark tool using the clang compiler and count the number of warnings. We activate almost all warnings for this. We have weighted the warnings, such that each warning has a weight of 1, 2, or 3, where 3 is most dangerous (for instance, implicit type conversions that might result in precision loss are level 3 warnings). We calculate a weighted sum of clang warnings, where each warning that occurs in the compilation adds its level (1, 2, or 3) to the weighted sum. Additionally, we execute the tool with clang sanitizers ([ASan](https://clang.llvm.org/docs/AddressSanitizer.html) and [UBSan](https://clang.llvm.org/docs/UndefinedBehaviorSanitizer.html)) and if the sanitizers find warnings, we add them to the weighted sum. Sanitizer warnings default to level 3. The compiler and sanitizer score is calculated from the weighted sum of warnings per total LOC.
+* **assertions**: The count of assertions (either C-Style assert() or static_assert()) per total LOC.
+* **[cppcheck](http://cppcheck.sourceforge.net)**: The count of warnings found by the static code analyzer cppcheck per total LOC. Cppcheck categorizes its warnings; we have assigned each category a weight, similarly to the compiler warnings.
+* **[clang-tidy](http://clang.llvm.org/extra/clang-tidy/)**: The count of warnings found by the static code analyzer clang-tidy per total LOC. Clang-tidy categorizes its warnings; we have assigned each category a weight, similarly to the cppcheck and compiler warnings.
+* **cyclomatic complexity**: The cyclomatic complexity is a software metric to quantify the complexity/modularity of a program. See full Wikipedia article [here](https://en.wikipedia.org/wiki/Cyclomatic_complexity). We use the [lizard](https://github.com/terryyin/lizard) tool to assess the cyclomatic complexity of our benchmark tools. Keep in mind that the above table does not contain the real cyclomatic complexity values, but the scores, which rate all tools relative to each other regarding their cyclomatic complexity.
+* **[lizard](https://github.com/terryyin/lizard) warnings**: The number of functions that are considered too complex, relative to the total number of functions. Lizard counts a function as "too complex" if its cyclomatic complexity, its length, or its parameter count exceeds a certain treshold value.
+* **unique rate**: The amount of unique code; a higher amount of code duplication decreases this value. The unique rate is obtained using [lizard](https://github.com/terryyin/lizard).
+* **[kwstyle](https://kitware.github.io/KWStyle/)**: The count of warnings found by the static code style analyzer KWStyle per total LOC. We configure KWStyle using the `KWStyle.xml` file that is delivered with softwipe.
