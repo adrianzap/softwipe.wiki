@@ -34,4 +34,5 @@ Softwipe scores for each category are assigned such that the "best" program in e
 * `prank` multiple sequence alignment [paper](https://science.sciencemag.org/content/320/5883/1632)
 
 ## Scoring categories  
-**TODO Adrian**
+**TODO Adrian, briefly explain  every scoring category **
+* cyclomatic complexity: from Wikipedia: "Cyclomatic complexity is a software metric used to indicate the complexity of a program." See full article [here](https://en.wikipedia.org/wiki/Cyclomatic_complexity)
