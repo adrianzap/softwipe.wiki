@@ -25,9 +25,11 @@ Softwipe scores for each category are assigned such that the "best" program in e
 
 ## Tools included 
 
-* `indelible` program for simulating sequence data on phylogenetic trees [paper](https://academic.oup.com/mbe/article/26/8/1879/980884)
-* ms tool for population genetics simulations [paper](https://academic.oup.com/bioinformatics/article/18/2/337/225783)
-* mafft multiple sequence alignment tool 
+* `indelible` simulates sequence data on phylogenetic trees [paper](https://academic.oup.com/mbe/article/26/8/1879/980884)
+* `ms` population genetics simulations [paper](https://academic.oup.com/bioinformatics/article/18/2/337/225783)
+* `mafft` multiple sequence alignment [paper](https://academic.oup.com/mbe/article/30/4/772/1073398)
+* `mrbayes` Bayesian phylogenetic inference [paper](https://academic.oup.com/sysbio/article/61/3/539/1674894)
+* `bpp` multispecies coalescent analyses [paper](https://academic.oup.com/mbe/article/35/10/2585/5057515) TODO Adrian: have you used the latest version of bpp, i.e., the one described in the paper I link to? 
 
 ## Scoring categories  
 TODO Adrian
