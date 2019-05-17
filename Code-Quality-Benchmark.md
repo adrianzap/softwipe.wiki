@@ -30,6 +30,8 @@ Softwipe scores for each category are assigned such that the "best" program in e
 * `mafft` multiple sequence alignment [paper](https://academic.oup.com/mbe/article/30/4/772/1073398)
 * `mrbayes` Bayesian phylogenetic inference [paper](https://academic.oup.com/sysbio/article/61/3/539/1674894)
 * `bpp` multispecies coalescent analyses [paper](https://academic.oup.com/mbe/article/35/10/2585/5057515) **TODO Adrian: have you used the latest version of bpp, i.e., the one described in the paper I link to?** 
+* `tcoffee` multiple sequence alignment [paper](https://www.sciencedirect.com/science/article/pii/S0022283600940427)
+* `prank` multiple sequence alignment [paper](https://science.sciencemag.org/content/320/5883/1632)
 
 ## Scoring categories  
 **TODO Adrian**
