@@ -1,6 +1,7 @@
 
 
-To generate a benchmark, we have executde softwipe on a collection of programs, most of which are bioinformatics tools. Some of the below tools (genesis, raxml-ng, repeatscounter) have been developed in our [lab] (http://www.exelixis-lab.org/). You will find a table containing their scores below. Note that this is still subject to change.
+To generate a benchmark, we have executde softwipe on a collection of programs, most of which are bioinformatics tools. Some of the below tools (genesis, raxml-ng, repeatscounter) have been developed in our 
+[lab](http://www.exelixis-lab.org/). You will find a table containing their scores below. Note that this is still subject to change.
 
 Softwipes scores for each category are given such that the "best" programs in each category achieve a 10/10 score, and the "worst" programs in each category achieve a 0/10 score. All categories use relative rates, e.g. number of compiler warnings / total LOC. Hence, it is possible to convert them to such scores, and compare the results of different programs. The overall score is the average over all categories.
 
