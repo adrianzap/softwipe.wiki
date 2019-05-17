@@ -25,7 +25,7 @@ Softwipe scores for each category are assigned such that the "best" program in e
 
 ## Tools included 
 
-* indelible program for simulating sequence data on phylogenetic trees [paper](https://academic.oup.com/mbe/article/26/8/1879/980884)
+* `indelible` program for simulating sequence data on phylogenetic trees [paper](https://academic.oup.com/mbe/article/26/8/1879/980884)
 * ms tool for population genetics simulations [paper](https://academic.oup.com/bioinformatics/article/18/2/337/225783)
 * mafft multiple sequence alignment tool 
 
