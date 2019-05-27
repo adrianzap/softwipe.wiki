@@ -25,13 +25,21 @@ Softwipe scores for each category are assigned such that the "best" program in e
 
 ## Tools included 
 
-* `indelible` simulates sequence data on phylogenetic trees [paper](https://academic.oup.com/mbe/article/26/8/1879/980884)
+* `indelible 1.03` simulates sequence data on phylogenetic trees [paper](https://academic.oup.com/mbe/article/26/8/1879/980884)
 * `ms` population genetics simulations [paper](https://academic.oup.com/bioinformatics/article/18/2/337/225783)
-* `mafft` multiple sequence alignment [paper](https://academic.oup.com/mbe/article/30/4/772/1073398)
-* `mrbayes` Bayesian phylogenetic inference [paper](https://academic.oup.com/sysbio/article/61/3/539/1674894)
-* `bpp` multispecies coalescent analyses [paper](https://academic.oup.com/mbe/article/35/10/2585/5057515) Currently, we use bpp 3.4 for this benchmark.
+* `mafft 7.407` multiple sequence alignment [paper](https://academic.oup.com/mbe/article/30/4/772/1073398)
+* `mrbayes 3.2.6` Bayesian phylogenetic inference [paper](https://academic.oup.com/sysbio/article/61/3/539/1674894)
+* `bpp 3.4` multispecies coalescent analyses [paper](https://academic.oup.com/mbe/article/35/10/2585/5057515)
 * `tcoffee` multiple sequence alignment [paper](https://www.sciencedirect.com/science/article/pii/S0022283600940427)
-* `prank` multiple sequence alignment [paper](https://science.sciencemag.org/content/320/5883/1632)
+* `prank 0.170427` multiple sequence alignment [paper](https://science.sciencemag.org/content/320/5883/1632)
+* `sf (SweepFinder)` population genetics [paper](https://genome.cshlp.org/content/15/11/1566.long)
+* `seq-gen 1.3.4` phylogenetic sequence evolution simulation [paper](https://www.ncbi.nlm.nih.gov/pubmed/9183526)
+* `dawg 1.2` phylogenetic sequence evolution simulation [github](https://github.com/reedacartwright/dawg)
+* `repeatscounter` evaluates quality of a data distribution for phylogenetic inference [github](https://github.com/BenoitMorel/RepeatsCounter/)
+* `raxml-ng 0.8.1` phylogenetic inference [paper](https://academic.oup.com/bioinformatics/article/30/9/1312/238053)
+* `genesis 0.22.1` phylogeny library |github](https://github.com/lczech/genesis)
+* `HyperPhylo` judicious hypergraph partitioning, for creating a data distribution for phylogenetic inference [paper](https://www.biorxiv.org/content/10.1101/579318v1)
+* `KaHyPar` hypergraph partitioning tool [website](http://kahypar.org)
 
 ## Scoring categories
 
