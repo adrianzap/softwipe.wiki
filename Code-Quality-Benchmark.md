@@ -37,7 +37,7 @@ Softwipe scores for each category are assigned such that the "best" program in e
 * `dawg 1.2` phylogenetic sequence evolution simulation [github](https://github.com/reedacartwright/dawg)
 * `repeatscounter` evaluates quality of a data distribution for phylogenetic inference [github](https://github.com/BenoitMorel/RepeatsCounter/)
 * `raxml-ng 0.8.1` phylogenetic inference [paper](https://academic.oup.com/bioinformatics/article/30/9/1312/238053)
-* `genesis 0.22.1` phylogeny library |github](https://github.com/lczech/genesis)
+* `genesis 0.22.1` phylogeny library [github](https://github.com/lczech/genesis)
 * `HyperPhylo` judicious hypergraph partitioning, for creating a data distribution for phylogenetic inference [paper](https://www.biorxiv.org/content/10.1101/579318v1)
 * `KaHyPar` hypergraph partitioning tool [website](http://kahypar.org)
 
