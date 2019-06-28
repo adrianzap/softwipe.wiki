@@ -7,24 +7,34 @@ Softwipe scores for each category are assigned such that the "best" program in e
 
 | program        | overall | compiler_and_sanitizer | assertions | cppcheck | clang_tidy | cyclomatic_complexity | lizard_warnings | unique | kwstyle |
 |----------------|---------|------------------------|------------|----------|------------|-----------------------|-----------------|--------|---------|
-| genesis        | 9.6     | 10                     | 10         | 9        | 8.8        | 10                    | 10              | 9.1    | 9.6     |
+| genesis        | 9.3     | 8.2                    | 10         | 9        | 8.8        | 10                    | 10              | 9.1    | 9.6     |
 | hyperphylo     | 9.2     | 8.8                    | 10         | 9.3      | 7.7        | 9.9                   | 10              | 8.6    | 9.5     |
 | raxml-ng       | 8.3     | 10                     | 8.5        | 7.8      | 8.8        | 8.8                   | 7.9             | 4.5    | 9.9     |
 | repeatscounter | 7.9     | 9.6                    | 0          | 10       | 9.6        | 10                    | 10              | 4.4    | 10      |
+| phyml          | 7.9     | 9.3                    | 9.8        | 7        | 10         | 6.8                   | 5.5             | 6.2    | 8.4     |
 | dawg           | 7.7     | 6.5                    | 4.6        | 8.6      | 9.6        | 10                    | 9.6             | 2.7    | 9.7     |
 | kahypar        | 7.6     | 6.2                    | 0.3        | 9.2      | 9.2        | 10                    | 10              | 5.8    | 10      |
+| minimap        | 7.1     | 2.3                    | 5.1        | 7.4      | 10         | 7.7                   | 7.1             | 8.6    | 8.7     |
 | seq-gen        | 7       | 7.8                    | 0          | 8.2      | 7.3        | 7.5                   | 7.1             | 10     | 8.1     |
+| clustal        | 7       | 5.3                    | 6.1        | 8.2      | 10         | 6.5                   | 5.3             | 5.8    | 8.5     |
+| samtools       | 6.7     | 7.9                    | 2.5        | 8.3      | 4.5        | 6.8                   | 5.4             | 9.1    | 9       |
 | sf             | 6.6     | 6.9                    | 2.1        | 7.1      | 7.3        | 6.5                   | 4.2             | 9.1    | 9.4     |
+| swarm          | 6.6     | 2.9                    | 0          | 9.4      | 10         | 8.7                   | 8.2             | 3.2    | 10      |
 | prank          | 6.2     | 3.8                    | 10         | 3.3      | 6          | 8.3                   | 8.1             | 0.9    | 8.9     |
 | tcoffee        | 5.6     | 4.4                    | 0          | 7.6      | 7.1        | 6.8                   | 5.8             | 4.7    | 8.3     |
+| iqtree         | 5.5     | 0                      | 5.1        | 7        | 0          | 9.1                   | 8.7             | 5.2    | 9.1     |
+| vsearch        | 5.3     | 3.8                    | 0          | 9        | 0          | 7.1                   | 6.2             | 6      | 10      |
 | bpp            | 5.2     | 9                      | 0          | 5.5      | 6.1        | 3.6                   | 0.6             | 8.3    | 8.6     |
 | mrbayes        | 5       | 9.8                    | 3          | 9        | 6          | 0                     | 0.1             | 3.5    | 8.6     |
 | mafft          | 4.6     | 8.4                    | 0          | 8.1      | 6.7        | 2.3                   | 2.1             | 0      | 9.1     |
+| gadget         | 4.6     | 7.5                    | 0          | 8.3      | 2.7        | 2.7                   | 0               | 5.9    | 9.8     |
 | ms             | 4.1     | 6.4                    | 0          | 0        | 3.1        | 7.8                   | 7.1             | 8.8    | 0       |
+| athena         | 3.9     | 3.3                    | 0.1        | 4.5      | 1.4        | 7                     | 5.2             | 0.1    | 9.6     |
 | indelible      | 2.4     | 0                      | 0          | 4.7      | 0          | 3.7                   | 3.2             | 7.6    | 0       |
 
 ## Tools included 
 
+Bioinformatics-related tools:
 * `indelible 1.03` simulates sequence data on phylogenetic trees [paper](https://academic.oup.com/mbe/article/26/8/1879/980884)
 * `ms` population genetics simulations [paper](https://academic.oup.com/bioinformatics/article/18/2/337/225783)
 * `mafft 7.407` multiple sequence alignment [paper](https://academic.oup.com/mbe/article/30/4/772/1073398)
@@ -38,8 +48,19 @@ Softwipe scores for each category are assigned such that the "best" program in e
 * `repeatscounter` evaluates quality of a data distribution for phylogenetic inference [github](https://github.com/BenoitMorel/RepeatsCounter/)
 * `raxml-ng 0.8.1` phylogenetic inference [paper](https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btz305/5487384)
 * `genesis 0.22.1` phylogeny library [github](https://github.com/lczech/genesis)
+* `minimap 2.17-r943` pairwise sequence alignment [paper](https://academic.oup.com/bioinformatics/article-abstract/34/18/3094/4994778?redirectedFrom=fulltext)
+* `Clustal Omega 1.2.4` multiple sequence alignment [paper](https://www.embopress.org/cgi/doi/10.1038/msb.2011.75)
+* `samtools 1.9` utilities for processing SAM (Sequence Alignment/Map) files [paper](https://academic.oup.com/bioinformatics/article/25/16/2078/204688?searchresult=1)
+* `vsearch 2.13.4` metagenomics functions (paper)[https://www.ncbi.nlm.nih.gov/pubmed/27781170]
+* `swarm 2.2.2` amplicon clustering (paper)[https://www.ncbi.nlm.nih.gov/pubmed/26713226]
+* `phyml 3.3.20190321` phylogenetic inference (paper)[https://www.ncbi.nlm.nih.gov/pubmed/20525638]
+* `IQ-TREE 1.6.10` phylogenetic inference (paper)[https://academic.oup.com/mbe/article/32/1/268/2925592]
 * `HyperPhylo` judicious hypergraph partitioning, for creating a data distribution for phylogenetic inference [paper](https://www.biorxiv.org/content/10.1101/579318v1)
+
+Other tools:
 * `KaHyPar` hypergraph partitioning tool [website](http://kahypar.org)
+* `Athena++` magnetohydrodynamics [paper](https://ui.adsabs.harvard.edu/abs/2018JCoPh.375.1365F/abstract)
+* `Gadget 2` simulations of cosmological structure formations [paper](https://wwwmpa.mpa-garching.mpg.de/gadget/gadget2-paper.pdf)
 
 ## Scoring categories
 
