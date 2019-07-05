@@ -37,7 +37,7 @@ Softwipe scores for each category are assigned such that the "best" program in e
 Bioinformatics-related tools:
 * `indelible 1.03` simulates sequence data on phylogenetic trees [paper](https://academic.oup.com/mbe/article/26/8/1879/980884)
 * `ms` population genetics simulations [paper](https://academic.oup.com/bioinformatics/article/18/2/337/225783)
-* `mafft 7.407` multiple sequence alignment [paper](https://academic.oup.com/mbe/article/30/4/772/1073398)
+* `mafft 7.429` multiple sequence alignment [paper](https://academic.oup.com/mbe/article/30/4/772/1073398)
 * `mrbayes 3.2.6` Bayesian phylogenetic inference [paper](https://academic.oup.com/sysbio/article/61/3/539/1674894)
 * `bpp 3.4` multispecies coalescent analyses [paper](https://academic.oup.com/mbe/article/35/10/2585/5057515)
 * `tcoffee` multiple sequence alignment [paper](https://www.sciencedirect.com/science/article/pii/S0022283600940427)
