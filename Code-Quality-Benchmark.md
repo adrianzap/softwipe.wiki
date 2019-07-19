@@ -51,10 +51,10 @@ Bioinformatics-related tools:
 * `minimap 2.17-r943` pairwise sequence alignment [paper](https://academic.oup.com/bioinformatics/article-abstract/34/18/3094/4994778?redirectedFrom=fulltext)
 * `Clustal Omega 1.2.4` multiple sequence alignment [paper](https://www.embopress.org/cgi/doi/10.1038/msb.2011.75)
 * `samtools 1.9` utilities for processing SAM (Sequence Alignment/Map) files [paper](https://academic.oup.com/bioinformatics/article/25/16/2078/204688?searchresult=1)
-* `vsearch 2.13.4` metagenomics functions (paper)[https://www.ncbi.nlm.nih.gov/pubmed/27781170]
-* `swarm 2.2.2` amplicon clustering (paper)[https://www.ncbi.nlm.nih.gov/pubmed/26713226]
-* `phyml 3.3.20190321` phylogenetic inference (paper)[https://www.ncbi.nlm.nih.gov/pubmed/20525638]
-* `IQ-TREE 1.6.10` phylogenetic inference (paper)[https://academic.oup.com/mbe/article/32/1/268/2925592]
+* `vsearch 2.13.4` metagenomics functions [paper](https://www.ncbi.nlm.nih.gov/pubmed/26713226) [github](https://github.com/torognes/swarm)
+* `swarm 2.2.2` amplicon clustering [paper](https://www.ncbi.nlm.nih.gov/pubmed/27781170) [github](https://github.com/torognes/vsearch)
+* `phyml 3.3.20190321` phylogenetic inference [paper](https://www.ncbi.nlm.nih.gov/pubmed/20525638)
+* `IQ-TREE 1.6.10` phylogenetic inference [paper](https://academic.oup.com/mbe/article/32/1/268/2925592)
 * `HyperPhylo` judicious hypergraph partitioning, for creating a data distribution for phylogenetic inference [paper](https://www.biorxiv.org/content/10.1101/579318v1)
 
 Other tools:
