@@ -3,34 +3,36 @@
 To generate a benchmark, we have executed softwipe on a collection of programs, most of which are bioinformatics tools from the area of evolutionary biology. Some of the below tools (genesis, raxml-ng, repeatscounter, hyperphylo) have been developed in our 
 [lab](http://www.exelixis-lab.org/). You will find a table containing the code quality scores below. Note that this is subject to change as we are refining our scoring criteria and including more tools.
 
-Softwipe scores for each category are assigned such that the "best" program in each category obtains a 10 out of 10 score, and the "worst" program in each category is assigned a 0 out of 10 score. All code quality categories use relative scores. For instance, we calculate the number of compiler warnings per total Lines Of Code (LOC). Hence, we can use those relative scores to compare and rank the different programs in our benchmark. The overall score that is used for our ranking is simply the average over all score categories. You can find a detailed description of the scoring categories and the tools included in our benchmark below. 
+Softwipe scores for each category are assigned such that the "best" program in each category that is not an outlier obtains a 10 out of 10 score, and the "worst" program in each category that is not an outlier is assigned a 0 out of 10 score. An outlier is defined to be a value that lies outside of [Turkey's fences](https://en.wikipedia.org/wiki/Outlier#Tukey's_fences).
+
+All code quality categories use relative scores. For instance, we calculate the number of compiler warnings per total Lines Of Code (LOC). Hence, we can use those relative scores to compare and rank the different programs in our benchmark. The overall score that is used for our ranking is simply the average over all score categories. You can find a detailed description of the scoring categories and the tools included in our benchmark below. 
 
 | program        | overall | compiler_and_sanitizer | assertions | cppcheck | clang_tidy | cyclomatic_complexity | lizard_warnings | unique | kwstyle |
 |----------------|---------|------------------------|------------|----------|------------|-----------------------|-----------------|--------|---------|
-| genesis        | 9.2     | 8.4                    | 10.0       | 9.0      | 9.4        | 10.0                  | 10.0            | 9.1    | 7.9     |
-| hyperphylo     | 9.1     | 8.9                    | 10.0       | 9.4      | 8.6        | 9.8                   | 9.9             | 8.6    | 7.3     |
-| raxml-ng       | 8.3     | 10.0                   | 8.5        | 7.8      | 9.4        | 8.7                   | 7.9             | 4.5    | 9.3     |
-| repeatscounter | 8.0     | 9.7                    | 0.0        | 10.0     | 10.0       | 9.9                   | 10.0            | 4.4    | 9.9     |
-| kahypar        | 7.7     | 6.7                    | 0.3        | 9.2      | 9.7        | 9.9                   | 9.8             | 5.8    | 10.0    |
-| dawg           | 7.6     | 7.0                    | 4.6        | 8.7      | 10.0       | 9.9                   | 9.5             | 2.7    | 8.4     |
-| phyml          | 7.0     | 9.4                    | 9.8        | 7.1      | 10.0       | 6.7                   | 5.7             | 6.2    | 1.5     |
-| swarm          | 6.6     | 3.8                    | 0.0        | 9.4      | 10.0       | 8.6                   | 8.2             | 3.2    | 9.9     |
-| minimap        | 6.6     | 3.2                    | 5.1        | 7.5      | 10.0       | 7.6                   | 7.1             | 8.6    | 3.3     |
-| sf             | 6.5     | 7.3                    | 2.1        | 7.2      | 8.3        | 6.5                   | 4.5             | 9.1    | 7.0     |
-| samtools       | 6.4     | 8.1                    | 2.5        | 8.4      | 6.2        | 6.7                   | 5.6             | 9.1    | 4.7     |
-| clustal        | 6.2     | 5.8                    | 6.1        | 8.3      | 10.0       | 6.5                   | 5.5             | 5.8    | 1.9     |
-| seq-gen        | 6.2     | 8.1                    | 0.0        | 8.3      | 8.3        | 7.4                   | 7.1             | 10.0   | 0.0     |
-| prank          | 5.9     | 4.5                    | 10.0       | 3.5      | 7.3        | 8.2                   | 8.1             | 0.9    | 4.4     |
-| vsearch        | 5.4     | 4.6                    | 0.0        | 9.1      | 0.0        | 7.0                   | 6.4             | 6.0    | 9.8     |
-| iqtree         | 5.3     | 0.0                    | 5.1        | 7.1      | 2.3        | 9.0                   | 8.7             | 5.2    | 5.2     |
-| tcoffee        | 4.9     | 5.1                    | 0.0        | 7.7      | 8.2        | 6.7                   | 6.0             | 4.7    | 1.0     |
-| gadget         | 4.8     | 7.8                    | 0.0        | 8.3      | 4.9        | 2.7                   | 0.0             | 5.9    | 9.1     |
-| bpp            | 4.8     | 9.1                    | 0.0        | 5.6      | 7.4        | 3.6                   | 1.2             | 8.3    | 2.8     |
-| mrbayes        | 4.5     | 9.8                    | 3.0        | 9.0      | 7.3        | 0.0                   | 0.7             | 3.5    | 2.5     |
-| ms             | 4.4     | 6.8                    | 0.0        | 0.0      | 5.1        | 7.7                   | 7.2             | 8.8    | 0.0     |
-| athena         | 4.2     | 4.2                    | 0.1        | 4.7      | 3.9        | 6.9                   | 5.4             | 0.6    | 7.7     |
-| mafft          | 4.0     | 8.6                    | 0.0        | 8.1      | 5.1        | 2.3                   | 2.4             | 0.0    | 5.3     |
-| indelible      | 2.8     | 0.0                    | 0.0        | 4.8      | 2.7        | 3.7                   | 3.6             | 7.6    | 0.0     |
+| genesis        | 9.0     | 8.4                    | 10.0       | 8.2      | 9.1        | 10.0                  | 9.6             | 8.9    | 7.9     |
+| hyperphylo     | 8.9     | 8.9                    | 10.0       | 8.8      | 8.3        | 9.7                   | 9.4             | 8.4    | 7.3     |
+| kahypar        | 8.7     | 7.1                    | 10.0       | 8.5      | 9.2        | 9.8                   | 9.5             | 5.6    | 10.0    |
+| repeatscounter | 7.9     | 9.7                    | 0.0        | 10.0     | 9.7        | 9.8                   | 10.0            | 4.3    | 9.9     |
+| raxml-ng       | 7.9     | 10.0                   | 8.4        | 6.0      | 9.1        | 8.0                   | 7.6             | 4.4    | 9.3     |
+| dawg           | 7.3     | 7.0                    | 4.6        | 7.5      | 9.7        | 9.8                   | 9.1             | 2.6    | 8.4     |
+| phyml          | 6.4     | 9.4                    | 9.7        | 4.6      | 10.0       | 4.9                   | 5.4             | 6.0    | 1.5     |
+| swarm          | 6.4     | 3.8                    | 0.0        | 8.9      | 10.0       | 7.9                   | 7.9             | 3.1    | 9.9     |
+| minimap        | 6.1     | 3.2                    | 5.1        | 5.3      | 10.0       | 6.3                   | 6.8             | 8.4    | 3.3     |
+| samtools       | 5.9     | 8.1                    | 2.5        | 7.0      | 6.0        | 4.9                   | 5.4             | 8.9    | 4.7     |
+| sf             | 5.9     | 7.3                    | 2.1        | 4.7      | 8.0        | 4.5                   | 4.3             | 8.9    | 7.0     |
+| clustal        | 5.7     | 5.9                    | 6.1        | 6.7      | 10.0       | 4.5                   | 5.3             | 5.7    | 1.9     |
+| seq-gen        | 5.7     | 8.1                    | 0.0        | 6.8      | 8.0        | 6.0                   | 6.9             | 10.0   | 0.0     |
+| prank          | 5.2     | 4.5                    | 10.0       | 0.0      | 7.1        | 7.2                   | 7.8             | 0.9    | 4.4     |
+| vsearch        | 5.0     | 4.6                    | 0.0        | 8.3      | 0.0        | 5.4                   | 6.1             | 5.8    | 9.8     |
+| iqtree         | 4.8     | 0.0                    | 5.1        | 4.5      | 2.2        | 8.4                   | 8.3             | 5.1    | 5.2     |
+| tcoffee        | 4.4     | 5.1                    | 0.0        | 5.7      | 7.9        | 4.9                   | 5.8             | 4.6    | 1.0     |
+| mrbayes        | 4.3     | 9.8                    | 3.0        | 8.2      | 7.1        | 0.0                   | 0.7             | 3.5    | 2.5     |
+| gadget         | 4.3     | 7.8                    | 0.0        | 6.9      | 4.7        | 0.0                   | 0.0             | 5.7    | 9.1     |
+| ms             | 4.2     | 6.8                    | 0.0        | 0.0      | 5.0        | 6.4                   | 6.9             | 8.6    | 0.0     |
+| bpp            | 3.8     | 9.1                    | 0.0        | 1.7      | 7.2        | 0.0                   | 1.1             | 8.2    | 2.9     |
+| mafft          | 3.5     | 8.6                    | 0.0        | 6.5      | 4.9        | 0.0                   | 2.3             | 0.0    | 5.3     |
+| athena         | 3.3     | 4.2                    | 0.1        | 0.0      | 3.8        | 5.2                   | 5.2             | 0.6    | 7.7     |
+| indelible      | 1.7     | 0.0                    | 0.0        | 0.3      | 2.6        | 0.2                   | 3.4             | 7.4    | 0.0     |
 
 ## Tools included 
 
@@ -65,7 +67,7 @@ Other tools:
 ## Scoring categories
 
 * **compiler and sanitizer**: Here, we compile each benchmark tool using the clang compiler and count the number of warnings. We activate almost all warnings for this. We have weighted the warnings, such that each warning has a weight of 1, 2, or 3, where 3 is most dangerous (for instance, implicit type conversions that might result in precision loss are level 3 warnings). We calculate a weighted sum of clang warnings, where each warning that occurs in the compilation adds its level (1, 2, or 3) to the weighted sum. Additionally, we execute the tool with clang sanitizers ([ASan](https://clang.llvm.org/docs/AddressSanitizer.html) and [UBSan](https://clang.llvm.org/docs/UndefinedBehaviorSanitizer.html)) and if the sanitizers find warnings, we add them to the weighted sum. Sanitizer warnings default to level 3. The compiler and sanitizer score is calculated from the weighted sum of warnings per total LOC.
-* **assertions**: The count of assertions (either C-Style assert() or static_assert()) per total LOC.
+* **assertions**: The count of assertions (C-Style assert(), static_assert(), or custom assert macros, if defined) per total LOC.
 * **[cppcheck](http://cppcheck.sourceforge.net)**: The count of warnings found by the static code analyzer cppcheck per total LOC. Cppcheck categorizes its warnings; we have assigned each category a weight, similarly to the compiler warnings.
 * **[clang-tidy](http://clang.llvm.org/extra/clang-tidy/)**: The count of warnings found by the static code analyzer clang-tidy per total LOC. Clang-tidy categorizes its warnings; we have assigned each category a weight, similarly to the cppcheck and compiler warnings.
 * **cyclomatic complexity**: The cyclomatic complexity is a software metric to quantify the complexity/modularity of a program. See full Wikipedia article [here](https://en.wikipedia.org/wiki/Cyclomatic_complexity). We use the [lizard](https://github.com/terryyin/lizard) tool to assess the cyclomatic complexity of our benchmark tools. Keep in mind that the above table does not contain the real cyclomatic complexity values, but the scores, which rate all tools relative to each other regarding their cyclomatic complexity.
