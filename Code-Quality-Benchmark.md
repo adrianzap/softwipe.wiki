@@ -56,6 +56,7 @@ Bioinformatics-related tools:
 * `swarm 2.2.2` amplicon clustering [paper](https://www.ncbi.nlm.nih.gov/pubmed/27781170) [github](https://github.com/torognes/vsearch)
 * `phyml 3.3.20190321` phylogenetic inference [paper](https://www.ncbi.nlm.nih.gov/pubmed/20525638)
 * `IQ-TREE 1.6.10` phylogenetic inference [paper](https://academic.oup.com/mbe/article/32/1/268/2925592)
+* `cellcoal 1.0.0` coalescent simulation of single-cell NGS genotypes [github](https://github.com/dapogon/cellcoal)
 * `HyperPhylo` judicious hypergraph partitioning, for creating a data distribution for phylogenetic inference [paper](https://www.biorxiv.org/content/10.1101/579318v1)
 
 Other tools:
