@@ -1,5 +1,3 @@
-
-
 To generate a benchmark, we have executed softwipe on a collection of programs, most of which are bioinformatics tools from the area of evolutionary biology. Some of the below tools (genesis, raxml-ng, repeatscounter, hyperphylo) have been developed in our 
 [lab](http://www.exelixis-lab.org/). You will find a table containing the code quality scores below. Note that this is subject to change as we are refining our scoring criteria and including more tools.
 
@@ -30,6 +28,7 @@ All code quality categories use relative scores. For instance, we calculate the 
 | ms             | 4.4     | 6.8                    | 0.0        | 0.0      | 6.2        | 6.4                   | 6.9             | 8.6    | 0.0     |
 | mrbayes        | 4.3     | 9.8                    | 1.5        | 8.2      | 7.9        | 0.0                   | 0.7             | 3.5    | 2.5     |
 | bpp            | 3.9     | 9.1                    | 0.0        | 1.7      | 8.0        | 0.0                   | 1.1             | 8.2    | 2.9     |
+| cellcoal       | 3.7     | 9.7                    | 0.0        | 6.1      | 0.0        | 0.3                   | 0.0             | 7.4    | 5.9     |
 | mafft          | 3.6     | 8.6                    | 0.0        | 6.5      | 6.2        | 0.0                   | 2.3             | 0.0    | 5.3     |
 | athena         | 3.5     | 4.2                    | 0.0        | 0.0      | 5.3        | 5.2                   | 5.2             | 0.6    | 7.7     |
 | indelible      | 2.0     | 0.0                    | 0.0        | 0.3      | 4.3        | 0.2                   | 3.4             | 7.4    | 0.0     |
