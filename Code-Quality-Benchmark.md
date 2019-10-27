@@ -75,6 +75,38 @@ Other tools:
 * **unique rate**: The amount of unique code; a higher amount of code duplication decreases this value. The unique rate is obtained using [lizard](https://github.com/terryyin/lizard).
 * **[kwstyle](https://kitware.github.io/KWStyle/)**: The count of warnings found by the static code style analyzer KWStyle per total LOC. We configure KWStyle using the `KWStyle.xml` file that is delivered with softwipe.
 
+## Absolute values
+
+For comparability reasons, we provide the absolute values for all results from which the above table is derived. The following table contains each programs total lines of pure code (by which it is sorted), total number of functions, and the absolute results for each scoring category. Note that these are already weighted results, that is, for example, level 3 compiler warnings are counted as 3 warnings here.
+
+| program        | loc    | functions | compiler | sanitizer | assertions | cppcheck | clang_tidy | cyclomatic_complexity | lizard_warnings | unique             | kwstyle |
+|----------------|--------|-----------|----------|-----------|------------|----------|------------|-----------------------|-----------------|--------------------|---------|
+| iqtree         | 151954 | 8481      | 120388   | 0         | 1009       | 5107     | 34298      | 4.1                   | 395             | 0.9233             | 3461    |
+| tcoffee        | 114570 | 2989      | 33449    | 0         | 2          | 2832     | 8620       | 8.9                   | 403             | 0.8918             | 5783    |
+| mrbayes        | 91385  | 939       | 3432     | 0         | 214        | 1016     | 9631       | 22.2                  | 278             | 0.8733             | 3867    |
+| raxml-ng       | 84043  | 2259      | 2334     | 0         | 554        | 1942     | 2769       | 4.9                   | 173             | 0.8898             | 468     |
+| mafft          | 75281  | 905       | 7647     | 0         | 0          | 1526     | 13806      | 17.7                  | 220             | 0.8147             | 2046    |
+| phyml          | 68405  | 1549      | 4226     | 0         | 521        | 2080     | 22891      | 8.9                   | 224             | 0.9166             | 3274    |
+| samtools       | 64243  | 1950      | 0        | 0         | 127        | 1128     | 9175       | 8.9                   | 286             | 0.9648             | 1944    |
+| genesis        | 50232  | 3241      | 5603     | 1         | 779        | 553      | 1580       | 2.4                   | 43              | 0.9649             | 658     |
+| athena         | 48217  | 1125      | 16478    | 31        | 3          | 2665     | 10743      | 8.5                   | 173             | 0.8249             | 682     |
+| clustal        | 34148  | 883       | 8499     | 0         | 162        | 642      | 6897       | 9.4                   | 133             | 0.9106000000000000 | 1557    |
+| kahypar        | 30853  | 1780      | 5684     | 0         | 783        | 285      | 850        | 2.6                   | 31              | 0.91               | 54      |
+| prank          | 24023  | 756       | 7725     | 5         | 188        | 1606     | 2498       | 6.0                   | 54              | 0.8297             | 773     |
+| vsearch        | 23765  | 486       | 7615     | 0         | 0          | 253      | 8557       | 8.3                   | 60              | 0.9135             | 64      |
+| bpp            | 19762  | 464       | 1498     | 1         | 0          | 906      | 2005       | 15.1                  | 131             | 0.9527             | 798     |
+| gadget         | 12589  | 148       | 1866     | 0         | 0          | 228      | 2401       | 16.9                  | 47              | 0.9117000000000000 | 83      |
+| cellcoal       | 11000  | 66        | 471      | 0         | 0          | 246      | 6377       | 14.7                  | 21              | 0.9406             | 264     |
+| indelible      | 9697   | 216       | 5493     | 0         | 0          | 521      | 2583       | 14.9                  | 45              | 0.9406             | 4252    |
+| minimap        | 8841   | 339       | 3469     | 0         | 35         | 237      | 2520       | 7.1                   | 34              | 0.9569             | 334     |
+| swarm          | 6342   | 178       | 2301     | 0         | 0          | 46       | 2916       | 5.1                   | 12              | 0.8679000000000000 | 13      |
+| dawg           | 6106   | 414       | 1170     | 0         | 22         | 89       | 73         | 2.6                   | 12              | 0.8594000000000000 | 63      |
+| sf             | 4237   | 99        | 742      | 0         | 7          | 127      | 300        | 9.4                   | 18              | 0.9654             | 75      |
+| seq-gen        | 3980   | 120       | 528      | 0         | 0          | 73       | 280        | 7.5                   | 12              | 0.9839             | 222     |
+| ms             | 2156   | 71        | 431      | 0         | 0          | 222      | 390        | 7.0                   | 7               | 0.9597             | 641     |
+| repeatscounter | 1631   | 25        | 76       | 0         | 0          | 2        | 19         | 2.6                   | 0               | 0.887              | 4       |
+| hyperphylo     | 1409   | 114       | 121      | 0         | 49         | 11       | 87         | 2.8                   | 2               | 0.9576             | 23      |
+
 ## How to create the benchmark
 
 To calculate this benchmark, the results of all softwipe runs must be saved into a results directory that has one subdirectory for each tool that should be included in the benchmark. Most importantly, for each tool, the output of softwipe must be saved into a file called "softwipe_output.txt", which has to lie in the according subdirectory for that tool. For example, the directory structure has to look like this:
