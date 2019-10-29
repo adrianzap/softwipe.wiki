@@ -7,31 +7,31 @@ All code quality categories use relative scores. For instance, we calculate the 
 
 | program        | overall | compiler_and_sanitizer | assertions | cppcheck | clang_tidy | cyclomatic_complexity | lizard_warnings | unique | kwstyle |
 |----------------|---------|------------------------|------------|----------|------------|-----------------------|-----------------|--------|---------|
-| genesis        | 9.1     | 8.4                    | 10.0       | 8.2      | 9.6        | 10.0                  | 9.6             | 8.9    | 7.9     |
-| hyperphylo     | 8.9     | 8.9                    | 10.0       | 8.8      | 8.9        | 9.7                   | 9.4             | 8.4    | 7.3     |
-| kahypar        | 8.8     | 7.1                    | 10.0       | 8.5      | 9.6        | 9.8                   | 9.5             | 5.6    | 10.0    |
-| repeatscounter | 8.0     | 9.7                    | 0.0        | 10.0     | 10.0       | 9.8                   | 10.0            | 4.3    | 9.9     |
-| raxml-ng       | 7.4     | 10.0                   | 4.3        | 6.0      | 9.5        | 8.0                   | 7.6             | 4.4    | 9.3     |
-| dawg           | 7.1     | 7.0                    | 2.3        | 7.5      | 10.0       | 9.8                   | 9.1             | 2.6    | 8.4     |
-| samtools       | 5.9     | 8.1                    | 1.3        | 7.0      | 7.1        | 4.9                   | 5.4             | 8.9    | 4.7     |
-| seq-gen        | 5.8     | 8.1                    | 0.0        | 6.8      | 8.7        | 6.0                   | 6.9             | 10.0   | 0.0     |
-| sf             | 5.8     | 7.3                    | 1.1        | 4.7      | 8.7        | 4.5                   | 4.3             | 8.9    | 7.0     |
-| iqtree         | 5.4     | 0.0                    | 4.3        | 4.0      | 5.2        | 8.7                   | 8.5             | 6.4    | 6.1     |
-| vsearch        | 5.3     | 4.6                    | 0.0        | 8.3      | 2.2        | 5.4                   | 6.1             | 5.8    | 9.8     |
-| swarm          | 5.2     | 3.8                    | 0.0        | 8.9      | 0.0        | 7.9                   | 7.9             | 3.1    | 9.9     |
-| minimap        | 5.0     | 3.2                    | 2.6        | 5.3      | 3.9        | 6.3                   | 6.8             | 8.4    | 3.3     |
-| phyml          | 4.9     | 9.4                    | 4.9        | 4.6      | 2.8        | 4.9                   | 5.4             | 6.0    | 1.5     |
-| clustal        | 4.8     | 5.9                    | 3.1        | 6.7      | 5.8        | 4.5                   | 5.3             | 5.7    | 1.9     |
-| prank          | 4.7     | 4.5                    | 5.0        | 0.0      | 7.9        | 7.2                   | 7.8             | 0.9    | 4.4     |
-| tcoffee        | 4.4     | 5.1                    | 0.0        | 5.7      | 8.6        | 4.9                   | 5.8             | 4.6    | 1.0     |
-| gadget         | 4.4     | 7.8                    | 0.0        | 6.9      | 6.0        | 0.0                   | 0.0             | 5.7    | 9.1     |
-| ms             | 4.4     | 6.8                    | 0.0        | 0.0      | 6.2        | 6.4                   | 6.9             | 8.6    | 0.0     |
-| mrbayes        | 4.3     | 9.8                    | 1.5        | 8.2      | 7.9        | 0.0                   | 0.7             | 3.5    | 2.5     |
-| bpp            | 3.9     | 9.1                    | 0.0        | 1.7      | 8.0        | 0.0                   | 1.1             | 8.2    | 2.9     |
-| cellcoal       | 3.7     | 9.7                    | 0.0        | 6.1      | 0.0        | 0.3                   | 0.0             | 7.4    | 5.9     |
-| mafft          | 3.6     | 8.6                    | 0.0        | 6.5      | 6.2        | 0.0                   | 2.3             | 0.0    | 5.3     |
-| athena         | 3.5     | 4.2                    | 0.0        | 0.0      | 5.3        | 5.2                   | 5.2             | 0.6    | 7.7     |
-| indelible      | 2.0     | 0.0                    | 0.0        | 0.3      | 4.3        | 0.2                   | 3.4             | 7.4    | 0.0     |
+| genesis        | 9.0     | 8.0                    | 10.0       | 8.2      | 9.4        | 10.0                  | 9.6             | 8.9    | 7.7     |
+| hyperphylo     | 8.8     | 8.5                    | 10.0       | 8.8      | 8.6        | 9.7                   | 9.4             | 8.4    | 7.1     |
+| kahypar        | 8.7     | 6.7                    | 10.0       | 8.5      | 9.5        | 9.8                   | 9.5             | 5.6    | 9.7     |
+| repeatscounter | 7.9     | 9.2                    | 0.0        | 10.0     | 10.0       | 9.8                   | 10.0            | 4.3    | 9.6     |
+| raxml-ng       | 7.3     | 9.5                    | 4.3        | 6.0      | 9.4        | 8.0                   | 7.6             | 4.4    | 9.0     |
+| dawg           | 7.0     | 6.6                    | 2.3        | 7.5      | 10.0       | 9.8                   | 9.1             | 2.6    | 8.2     |
+| swarm          | 6.4     | 10.0                   | 0.3        | 9.6      | 0.2        | 8.3                   | 8.5             | 4.7    | 10.0    |
+| samtools       | 5.7     | 7.7                    | 1.3        | 7.0      | 6.2        | 4.9                   | 5.4             | 8.9    | 4.6     |
+| seq-gen        | 5.7     | 7.7                    | 0.0        | 6.8      | 8.3        | 6.0                   | 6.9             | 10.0   | 0.0     |
+| sf             | 5.7     | 6.9                    | 1.1        | 4.7      | 8.3        | 4.5                   | 4.3             | 8.9    | 6.8     |
+| iqtree         | 5.2     | 0.0                    | 4.3        | 4.0      | 3.9        | 8.7                   | 8.5             | 6.4    | 5.9     |
+| vsearch        | 4.9     | 4.3                    | 0.0        | 8.3      | 0.0        | 5.4                   | 6.1             | 5.8    | 9.5     |
+| minimap        | 4.7     | 3.1                    | 2.6        | 5.3      | 2.2        | 6.3                   | 6.8             | 8.4    | 3.2     |
+| clustal        | 4.6     | 5.6                    | 3.1        | 6.7      | 4.5        | 4.5                   | 5.3             | 5.7    | 1.8     |
+| phyml          | 4.6     | 8.9                    | 4.9        | 4.6      | 0.7        | 4.9                   | 5.5             | 6.0    | 1.4     |
+| prank          | 4.6     | 4.3                    | 5.0        | 0.0      | 7.3        | 7.2                   | 7.8             | 0.9    | 4.2     |
+| tcoffee        | 4.4     | 4.8                    | 0.0        | 5.7      | 8.2        | 4.9                   | 5.8             | 4.6    | 1.0     |
+| gadget         | 4.2     | 7.4                    | 0.0        | 6.9      | 4.9        | 0.0                   | 0.0             | 5.7    | 8.8     |
+| ms             | 4.2     | 6.5                    | 0.0        | 0.0      | 5.1        | 6.4                   | 6.9             | 8.6    | 0.0     |
+| mrbayes        | 4.1     | 9.3                    | 1.5        | 8.2      | 7.3        | 0.0                   | 0.7             | 3.5    | 2.4     |
+| bpp            | 3.7     | 8.7                    | 0.0        | 1.7      | 7.4        | 0.0                   | 1.1             | 8.2    | 2.8     |
+| cellcoal       | 3.6     | 9.2                    | 0.0        | 6.1      | 0.0        | 0.3                   | 0.0             | 7.4    | 5.7     |
+| mafft          | 3.4     | 8.2                    | 0.0        | 6.5      | 5.1        | 0.0                   | 2.4             | 0.0    | 5.1     |
+| athena         | 3.3     | 4.0                    | 0.0        | 0.0      | 3.9        | 5.2                   | 5.2             | 0.6    | 7.5     |
+| indelible      | 1.8     | 0.0                    | 0.0        | 0.3      | 2.7        | 0.2                   | 3.5             | 7.4    | 0.0     |
 
 ## Tools included 
 
@@ -52,8 +52,8 @@ Bioinformatics-related tools:
 * `minimap 2.17-r943` pairwise sequence alignment [paper](https://academic.oup.com/bioinformatics/article-abstract/34/18/3094/4994778?redirectedFrom=fulltext)
 * `Clustal Omega 1.2.4` multiple sequence alignment [paper](https://www.embopress.org/cgi/doi/10.1038/msb.2011.75)
 * `samtools 1.9` utilities for processing SAM (Sequence Alignment/Map) files [paper](https://academic.oup.com/bioinformatics/article/25/16/2078/204688?searchresult=1)
-* `vsearch 2.13.4` metagenomics functions [paper](https://www.ncbi.nlm.nih.gov/pubmed/26713226) [github](https://github.com/torognes/swarm)
-* `swarm 2.2.2` amplicon clustering [paper](https://www.ncbi.nlm.nih.gov/pubmed/27781170) [github](https://github.com/torognes/vsearch)
+* `vsearch 2.13.4` metagenomics functions [paper](https://www.ncbi.nlm.nih.gov/pubmed/27781170) [github](https://github.com/torognes/vsearch)
+* `swarm 3.0.0` amplicon clustering [paper](https://www.ncbi.nlm.nih.gov/pubmed/26713226) [github](https://github.com/torognes/swarm)
 * `phyml 3.3.20190321` phylogenetic inference [paper](https://www.ncbi.nlm.nih.gov/pubmed/20525638)
 * `IQ-TREE 1.6.10` phylogenetic inference [paper](https://academic.oup.com/mbe/article/32/1/268/2925592)
 * `cellcoal 1.0.0` coalescent simulation of single-cell NGS genotypes [github](https://github.com/dapogon/cellcoal)
@@ -99,7 +99,7 @@ For comparability reasons, we provide the absolute values for all results from w
 | cellcoal       | 11000  | 66        | 471      | 0         | 0          | 246      | 6377       | 14.7                  | 21              | 0.9406             | 264     |
 | indelible      | 9697   | 216       | 5493     | 0         | 0          | 521      | 2583       | 14.9                  | 45              | 0.9406             | 4252    |
 | minimap        | 8841   | 339       | 3469     | 0         | 35         | 237      | 2520       | 7.1                   | 34              | 0.9569             | 334     |
-| swarm          | 6342   | 178       | 2301     | 0         | 0          | 46       | 2916       | 5.1                   | 12              | 0.8679000000000000 | 13      |
+| swarm          | 7092   | 212       | 0        | 0         | 3          | 25       | 2500       | 4.6                   | 10              | 0.8945000000000000 | 0       |
 | dawg           | 6106   | 414       | 1170     | 0         | 22         | 89       | 73         | 2.6                   | 12              | 0.8594000000000000 | 63      |
 | sf             | 4237   | 99        | 742      | 0         | 7          | 127      | 300        | 9.4                   | 18              | 0.9654             | 75      |
 | seq-gen        | 3980   | 120       | 528      | 0         | 0          | 73       | 280        | 7.5                   | 12              | 0.9839             | 222     |
