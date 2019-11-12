@@ -83,6 +83,7 @@ For comparability reasons, we provide the absolute values for all results from w
 
 | program        | loc    | functions | compiler | sanitizer | assertions | cppcheck | clang_tidy | cyclomatic_complexity | lizard_warnings | unique             | kwstyle |
 |----------------|--------|-----------|----------|-----------|------------|----------|------------|-----------------------|-----------------|--------------------|---------|
+| treerecs       | 171049 | 10187     | 24297    | 0         | 483        | 3436     | 21343      | 2.4                   | 210             | 0.845              | 3314    |
 | iqtree         | 151954 | 8481      | 120388   | 0         | 1009       | 5107     | 34298      | 4.1                   | 395             | 0.9233             | 3461    |
 | tcoffee        | 114570 | 2989      | 33449    | 0         | 2          | 2832     | 8620       | 8.9                   | 403             | 0.8918             | 5783    |
 | mrbayes        | 91385  | 939       | 3432     | 0         | 214        | 1016     | 9631       | 22.2                  | 278             | 0.8733             | 3867    |
