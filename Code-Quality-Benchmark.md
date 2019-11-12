@@ -14,6 +14,7 @@ All code quality categories use relative scores. For instance, we calculate the 
 | raxml-ng 0.8.1      | 7.3     | 9.5                    | 4.3        | 6.0      | 9.4        | 8.0                   | 7.6             | 4.4    | 9.0     |
 | dawg 1.2            | 7.0     | 6.6                    | 2.3        | 7.5      | 10.0       | 9.8                   | 9.1             | 2.6    | 8.2     |
 | swarm 3.0.0         | 6.4     | 10.0                   | 0.3        | 9.6      | 0.2        | 8.3                   | 8.5             | 4.7    | 10.0    |
+| treerecs 1.0        | 6.3     | 7.5                    | 1.8        | 6.5      | 6.8        | 10.0                  | 9.4             | 1.8    | 6.5     |
 | samtools 1.9        | 5.7     | 7.7                    | 1.3        | 7.0      | 6.2        | 4.9                   | 5.4             | 8.9    | 4.6     |
 | seq-gen 1.3.4       | 5.7     | 7.7                    | 0.0        | 6.8      | 8.3        | 6.0                   | 6.9             | 10.0   | 0.0     |
 | sf                  | 5.7     | 6.9                    | 1.1        | 4.7      | 8.3        | 4.5                   | 4.3             | 8.9    | 6.8     |
@@ -57,6 +58,7 @@ Bioinformatics-related tools:
 * `phyml 3.3.20190321` phylogenetic inference [paper](https://www.ncbi.nlm.nih.gov/pubmed/20525638)
 * `IQ-TREE 1.6.10` phylogenetic inference [paper](https://academic.oup.com/mbe/article/32/1/268/2925592)
 * `cellcoal 1.0.0` coalescent simulation of single-cell NGS genotypes [github](https://github.com/dapogon/cellcoal)
+* `treerecs 1.0` species- and gene-tree reconciliation [gitlab](https://gitlab.inria.fr/Phylophile/Treerecs)
 * `HyperPhylo` judicious hypergraph partitioning, for creating a data distribution for phylogenetic inference [paper](https://www.biorxiv.org/content/10.1101/579318v1)
 
 Other tools:
