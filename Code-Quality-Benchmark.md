@@ -15,6 +15,7 @@ All code quality categories use relative scores. For instance, we calculate the 
 | fastspar            | 8.0     | 9.2                    | 2.0        | 10.0     | 10.0       | 9.4                   | 8.6             | 9.6    | 5.1     |
 | repeatscounter      | 7.9     | 9.2                    | 0.0        | 10.0     | 10.0       | 9.8                   | 10.0            | 4.3    | 9.6     |
 | axe-0.3.3           | 7.8     | 9.1                    | 1.0        | 8.6      | 9.6        | 6.5                   | 8.5             | 9.0    | 9.7     |
+| glucose-3-drup      | 7.8     | 7.8                    | 10.0       | 7.2      | 9.8        | 9.3                   | 9.0             | 9.2    | 0.0     |
 | ExpansionHunter     | 7.6     | 9.0                    | 2.2        | 9.6      | 9.2        | 10.0                  | 9.8             | 1.6    | 9.3     |
 | virulign-1.0.1      | 7.6     | 9.0                    | 1.5        | 9.6      | 9.9        | 7.6                   | 7.5             | 6.2    | 9.4     |
 | raxml-ng 0.8.1      | 7.3     | 9.5                    | 4.3        | 6.0      | 9.4        | 8.0                   | 7.6             | 4.4    | 9.0     |
@@ -109,6 +110,7 @@ Other tools:
 * `Athena++` magnetohydrodynamics [paper](https://ui.adsabs.harvard.edu/abs/2018JCoPh.375.1365F/abstract)
 * `Gadget 2` simulations of cosmological structure formations [paper](https://wwwmpa.mpa-garching.mpg.de/gadget/gadget2-paper.pdf)
 * `Candy Kingdom` modular collection of SAT solvers and tools for structure analysis in SAT problems [github](https://github.com/Udopia/candy-kingdom)
+* `glucose-3-drup` Glucose 3.0 (a SAT solver) with online DRUP proofs and proof traversal [github](https://github.com/agurfinkel/glucose-3-drup)
 
 ## Scoring categories
 
@@ -157,6 +159,7 @@ For comparability reasons, we provide the absolute values for all results from w
 | PopLDdecay     | 6557   | 57        | 790      | 0         | 0          | 39       | 3          | 19.5                  | 20              | 0.4369             | 1418    |
 | dawg           | 6106   | 414       | 1170     | 0         | 22         | 89       | 73         | 2.6                   | 12              | 0.8594000000000000 | 63      |
 | cryfa-18.06    | 4924   | 84        | 564      | 0         | 7          | 175      | 277        | 6.8                   | 7               | 0.8682             | 378     |
+| glucose-3-drup | 4772   | 479       | 586      | 0         | 149        | 79       | 86         | 3.3                   | 16              | 0.9705             | 318     |
 | dna-nn-0.1     | 4768   | 210       | 1307     | 0         | 30         | 65       | 649        | 6.4                   | 22              | 0.923              | 82      |
 | ngsLD          | 4373   | 113       | 434      | 0         | 0          | 58       | 709        | 8.3                   | 14              | 0.9643             | 69      |
 | sf             | 4237   | 99        | 742      | 0         | 7          | 127      | 300        | 9.4                   | 18              | 0.9654             | 75      |
