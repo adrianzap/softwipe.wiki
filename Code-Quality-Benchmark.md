@@ -10,6 +10,7 @@ All code quality categories use relative scores. For instance, we calculate the 
 | genesis 0.22.1      | 9.0     | 8.0                    | 10.0       | 8.2      | 9.4        | 10.0                  | 9.6             | 8.9    | 7.7     |
 | hyperphylo          | 8.8     | 8.5                    | 10.0       | 8.8      | 8.6        | 9.7                   | 9.4             | 8.4    | 7.1     |
 | kahypar             | 8.7     | 6.7                    | 10.0       | 8.5      | 9.5        | 9.8                   | 9.5             | 5.6    | 9.7     |
+| candy-kingdom       | 8.3     | 10.0                   | 5.9        | 7.1      | 9.1        | 10.0                  | 9.9             | 7.1    | 7.5     |
 | bindash-1.0         | 8.2     | 8.3                    | 5.0        | 6.9      | 10.0       | 9.4                   | 9.7             | 7.8    | 8.7     |
 | fastspar            | 8.0     | 9.2                    | 2.0        | 10.0     | 10.0       | 9.4                   | 8.6             | 9.6    | 5.1     |
 | repeatscounter      | 7.9     | 9.2                    | 0.0        | 10.0     | 10.0       | 9.8                   | 10.0            | 4.3    | 9.6     |
@@ -107,6 +108,7 @@ Other tools:
 * `KaHyPar` hypergraph partitioning tool [website](http://kahypar.org)
 * `Athena++` magnetohydrodynamics [paper](https://ui.adsabs.harvard.edu/abs/2018JCoPh.375.1365F/abstract)
 * `Gadget 2` simulations of cosmological structure formations [paper](https://wwwmpa.mpa-garching.mpg.de/gadget/gadget2-paper.pdf)
+* `Candy Kingdom` modular collection of SAT solvers and tools for structure analysis in SAT problems [github](https://github.com/Udopia/candy-kingdom)
 
 ## Scoring categories
 
@@ -145,6 +147,7 @@ For comparability reasons, we provide the absolute values for all results from w
 | HLA-LA         | 23811  | 462       | 6101     | 0         | 1653       | 694      | 3520       | 8.3                   | 55              | 0.872              | 1217    |
 | vsearch        | 23765  | 486       | 7615     | 0         | 0          | 253      | 8557       | 8.3                   | 60              | 0.9135             | 64      |
 | bpp            | 19762  | 464       | 1498     | 1         | 0          | 906      | 2005       | 15.1                  | 131             | 0.9527             | 798     |
+| candy-kingdom  | 14641  | 1491      | 31       | 0         | 134        | 244      | 654        | 1.9                   | 4               | 0.9352             | 205     |
 | gadget         | 12589  | 148       | 1866     | 0         | 0          | 228      | 2401       | 16.9                  | 47              | 0.9117000000000000 | 83      |
 | fastspar       | 11346  | 90        | 540      | 0         | 35         | 9        | 117        | 3.1                   | 4               | 0.9779             | 310     |
 | cellcoal       | 11000  | 66        | 471      | 0         | 0          | 246      | 6377       | 14.7                  | 21              | 0.9406             | 264     |
