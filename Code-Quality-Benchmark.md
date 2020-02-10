@@ -5,8 +5,8 @@ Softwipe scores for each category are assigned such that the "best" program in e
 
 All code quality categories use relative scores. For instance, we calculate the number of compiler warnings per total Lines Of Code (LOC). Hence, we can use those relative scores to compare and rank the different programs in our benchmark. The overall score that is used for our ranking is simply the average over all score categories. You can find a detailed description of the scoring categories and the tools included in our benchmark below. 
 
-| program             | overall | compiler_and_sanitizer | assertions | cppcheck | clang_tidy | cyclomatic_complexity | lizard_warnings | unique | kwstyle | infer |
-|---------------------|---------|------------------------|------------|----------|------------|-----------------------|-----------------|--------|---------|-------|
+| program             | overall | relative score | compiler_and_sanitizer | assertions | cppcheck | clang_tidy | cyclomatic_complexity | lizard_warnings | unique | kwstyle | infer |
+|---------------------|---------|----------------|------------------------|------------|----------|------------|-----------------------|-----------------|--------|---------|-------|
 | genesis             | 8.6     | 8.8            | 8.0                    | 9.2        | 8.2      | 8.7        | 9.0                   | 9.4             | 8.3    | 8.3     | N/A   |
 | hyperphylo          | 8.6     | 8.6            | 8.5                    | 10.0       | 8.6      | 8.0        | 8.9                   | 9.2             | 8.0    | 7.9     | N/A   |
 | kahypar             | 8.4     | 8.5            | 6.7                    | 10.0       | 8.4      | 8.8        | 9.0                   | 9.2             | 5.3    | 9.8     | N/A   |
