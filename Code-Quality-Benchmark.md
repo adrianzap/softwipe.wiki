@@ -56,6 +56,7 @@ All code quality categories use relative scores. For instance, we calculate the 
 | ms                  | 3.7     | 3.7            | 6.5                    | 0.0        | 0.0      | 3.4        | 6.2                   | 5.3             | 8.1    | 0.0     | N/A   |
 | mafft               | 3.3     | 3.1            | 8.2                    | 0.0        | 6.7      | 3.3        | 0.3                   | 0.4             | 0.8    | 6.5     | N/A   |
 | athena              | 2.9     | 2.8            | 3.7                    | 0.0        | 0.8      | 2.0        | 4.8                   | 2.4             | 1.0    | 8.2     | N/A   |
+| covid-sim-0.13.0    | 2.5     | 2.4            | 6.7                    | 0.0        | 5.9      | 0.0        | 0.0                   | 0.0             | 7.3    | 0.3     | N/A   |
 | indelible           | 1.4     | 1.0            | 0.8                    | 0.0        | 0.9      | 1.1        | 0.7                   | 0.8             | 7.2    | 0.0     | N/A   |
 
 ## Tools included 
@@ -111,6 +112,7 @@ Other tools:
 * `Gadget 2` simulations of cosmological structure formations [paper](https://wwwmpa.mpa-garching.mpg.de/gadget/gadget2-paper.pdf)
 * `Candy Kingdom` modular collection of SAT solvers and tools for structure analysis in SAT problems [github](https://github.com/Udopia/candy-kingdom)
 * `glucose-3-drup` Glucose 3.0 (a SAT solver) with online DRUP proofs and proof traversal [github](https://github.com/agurfinkel/glucose-3-drup)
+* `CovidSim` COVID-19 microsimulation model developed by the MRC Centre for Global Infectious Disease Analysis hosted at Imperial College, London. [github](https://github.com/mrc-ide/covid-sim)
 
 ## Scoring categories
 
@@ -151,6 +153,7 @@ For comparability reasons, we provide the absolute values for all results from w
 | vsearch         | 23765  | 486       | 7615     | 0         | 0          | 253      | 8557       | 8.3                   | 60              | 0.9135             | 64      | N/A   |
 | bpp             | 19762  | 464       | 1498     | 1         | 0          | 906      | 2005       | 15.1                  | 131             | 0.9527             | 798     | N/A   |
 | candy-kingdom   | 15995  | 1496      | 31       | 0         | 134        | 244      | 659        | 1.9                   | 4               | 0.933              | 208     | N/A   |
+| covid-sim-0.13.0| 13200  | 124       | 2439     | 0         | 0          | 316      | 10360      | 32.5                  | 42              | 0.9434             | 1255    | N/A   |
 | gadget          | 12589  | 148       | 1866     | 0         | 0          | 228      | 2401       | 16.9                  | 47              | 0.9117000000000000 | 83      | N/A   |
 | fastspar        | 11346  | 90        | 540      | 0         | 35         | 9        | 117        | 3.1                   | 4               | 0.9779             | 310     | 12    |
 | cellcoal        | 11000  | 66        | 471      | 0         | 0          | 246      | 6377       | 14.7                  | 21              | 0.9406             | 264     | N/A   |
