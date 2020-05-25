@@ -112,7 +112,7 @@ Other tools:
 * `Gadget 2` simulations of cosmological structure formations [paper](https://wwwmpa.mpa-garching.mpg.de/gadget/gadget2-paper.pdf)
 * `Candy Kingdom` modular collection of SAT solvers and tools for structure analysis in SAT problems [github](https://github.com/Udopia/candy-kingdom)
 * `glucose-3-drup` Glucose 3.0 (a SAT solver) with online DRUP proofs and proof traversal [github](https://github.com/agurfinkel/glucose-3-drup)
-* `CovidSim` COVID-19 microsimulation model developed by the MRC Centre for Global Infectious Disease Analysis hosted at Imperial College, London. [github](https://github.com/mrc-ide/covid-sim)
+* `CovidSim 0.13.0` COVID-19 microsimulation model developed by the MRC Centre for Global Infectious Disease Analysis hosted at Imperial College, London. [github](https://github.com/mrc-ide/covid-sim)
 
 ## Scoring categories
 
