@@ -8,4 +8,4 @@ This tool is a follow-up to our work on code quality in the field of Bioinformat
 
 * [Installation](https://github.com/adrianzap/softwipe/wiki/Installation)
 * [Usage](https://github.com/adrianzap/softwipe/wiki/Usage)
-* [Code Quality Benchmark](https://github.com/adrianzap/softwipe/wiki/Code-score-comparison)
+* [Code Quality Benchmark](https://github.com/adrianzap/softwipe/wiki/Code-Quality-Benchmark)
