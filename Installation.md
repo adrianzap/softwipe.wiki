@@ -1,12 +1,16 @@
 # Installation
 
-Clone this repository to download softwipe:
+Clone this repository to download SoftWipe:
 ```
 git clone https://github.com/adrianzap/softwipe.git
 ```
 
 #### Dependencies
-There are some dependencies, but fear not! For macOS and Debian-based systems, softwipe can automatically install these dependencies for you. Just run softwipe (`sudo ./softwipe.py` - sudo is most likely required for installing the dependencies); if a dependency cannot be found, it will ask you whether it should automatically install it. Note for Mac users: Homebrew must be installed for the automatic installation of dependencies.
+There are some Python package dependencies, which need to be installed before running SoftWipe:
+* numpy >= 1.17.4 (<https://numpy.org/>, can be installed using pip)
+* scipy >= 1.3.3 (<https://www.scipy.org/>, can be installed using pip)
+
+And there are also some tool dependencies, but fear not! For macOS and Debian-based systems, SoftWipe can automatically install the following dependencies for you. Just run SoftWipe (`sudo ./softwipe.py` - sudo is most likely required for installing the dependencies); if a dependency cannot be found, it will ask you whether it should automatically install it. Note for Mac users: Homebrew must be installed for the automatic installation of dependencies.
 
 The following tools must be installed:
 * Clang (<https://clang.llvm.org>, probably available in your package manager)
