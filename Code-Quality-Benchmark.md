@@ -22,6 +22,7 @@ All code quality categories use relative scores. For instance, we calculate the 
 | glucose-3-drup      | 7.1     | 7.0            | 8.7                    | 10.0       | 7.2      | 9.6        | 9.0                   | 9.1             | 0.0    | 1.8     | 8.5   |
 | raxml-ng            | 7.0     | 7.0            | 9.5                    | 4.3        | 5.8      | 8.8        | 7.8                   | 6.3             | 3.9    | 9.3     | N/A   |
 | dawg                | 6.8     | 6.9            | 6.6                    | 2.3        | 7.4      | 9.6        | 9.0                   | 8.6             | 2.2    | 8.7     | N/A   |
+| SCIPhI-0.1.7        | 6.5     | 6.5            | 5.2                    | 0.5        | 7.6      | 9.1        | 8.8                   | 9.4             | 7.4    | 3.9     | N/A   |
 | ntEdit-1.2.3        | 6.4     | 6.2            | 6.8                    | 0.0        | 7.2      | 9.8        | 7.9                   | 6.7             | 3.8    | 7.7     | 8.1   |
 | defor               | 6.4     | 6.4            | 0.0                    | 0.0        | 5.8      | 10.0       | 6.9                   | 6.4             | 9.0    | 9.4     | 10.0  |
 | swarm               | 6.2     | 6.2            | 10.0                   | 0.3        | 9.4      | 0.3        | 8.0                   | 7.7             | 4.3    | 10.0    | N/A   |
@@ -105,6 +106,7 @@ Bioinformatics-related tools:
 * `emeraLD` rapid linkage disequilibrium estimation with massive datasets [paper](https://academic.oup.com/bioinformatics/article-abstract/35/1/164/5047763?redirectedFrom=fulltext)
 * `axe 0.3.3` rapid sequence read demultiplexing [paper](https://academic.oup.com/bioinformatics/article/34/22/3924/5026649)
 * `prequal` detecting non-homologous characters in sets of unaligned homologous sequences [paper](https://academic.oup.com/bioinformatics/article/34/22/3929/5026659)
+* `SCIPhI-0.1.7` mutation detection in tumor cells [github](https://github.com/cbg-ethz/SCIPhI)
 
 Other tools:
 * `KaHyPar` hypergraph partitioning tool [website](http://kahypar.org)
@@ -146,7 +148,7 @@ For comparability reasons, we provide the absolute values for all results from w
 | samtools        | 64243  | 1950      | 0        | 0         | 127        | 1128     | 9175       | 8.9                   | 286             | 0.9648             | 1944    | N/A   |
 | genesis         | 50232  | 3241      | 5603     | 1         | 779        | 553      | 1580       | 2.4                   | 43              | 0.9649             | 658     | N/A   |
 | athena          | 48217  | 1125      | 16478    | 31        | 3          | 2665     | 10743      | 8.5                   | 173             | 0.8249             | 682     | N/A   |
-| clustal         | 34148  | 883       | 8499     | 0         | 162        | 642      | 6897       | 9.4                   | 133             | 0.9106000000000000 | 1557    | N/A   |
+| clustal         | 34148  | 883       | 8499     | 0         | 162        | 642      | 6897       | 9.4                   | 133             | 0.9106             | 1557    | N/A   |
 | kahypar         | 30853  | 1780      | 5684     | 0         | 783        | 285      | 850        | 2.6                   | 31              | 0.91               | 54      | N/A   |
 | prank           | 24023  | 756       | 7725     | 5         | 188        | 1606     | 2498       | 6.0                   | 54              | 0.8297             | 773     | N/A   |
 | HLA-LA          | 23811  | 462       | 6101     | 0         | 1653       | 694      | 3520       | 8.3                   | 55              | 0.872              | 1217    | 170   |
@@ -154,15 +156,16 @@ For comparability reasons, we provide the absolute values for all results from w
 | bpp             | 19762  | 464       | 1498     | 1         | 0          | 906      | 2005       | 15.1                  | 131             | 0.9527             | 798     | N/A   |
 | candy-kingdom   | 15995  | 1496      | 31       | 0         | 134        | 244      | 659        | 1.9                   | 4               | 0.933              | 208     | N/A   |
 | covid-sim-0.13.0| 13200  | 124       | 2439     | 0         | 0          | 316      | 10360      | 32.5                  | 42              | 0.9434             | 1255    | N/A   |
-| gadget          | 12589  | 148       | 1866     | 0         | 0          | 228      | 2401       | 16.9                  | 47              | 0.9117000000000000 | 83      | N/A   |
+| gadget          | 12589  | 148       | 1866     | 0         | 0          | 228      | 2401       | 16.9                  | 47              | 0.9117             | 83      | N/A   |
 | fastspar        | 11346  | 90        | 540      | 0         | 35         | 9        | 117        | 3.1                   | 4               | 0.9779             | 310     | 12    |
 | cellcoal        | 11000  | 66        | 471      | 0         | 0          | 246      | 6377       | 14.7                  | 21              | 0.9406             | 264     | N/A   |
 | indelible       | 9697   | 216       | 5493     | 0         | 0          | 521      | 2583       | 14.9                  | 45              | 0.9406             | 4252    | N/A   |
 | minimap         | 8841   | 339       | 3469     | 0         | 35         | 237      | 2520       | 7.1                   | 34              | 0.9569             | 334     | N/A   |
 | glucose-3-drup  | 7981   | 868       | 586      | 0         | 197        | 123      | 91         | 2.5                   | 16              | 0.6929             | 495     | 16    |
-| swarm           | 7092   | 212       | 0        | 0         | 3          | 25       | 2500       | 4.6                   | 10              | 0.8945000000000000 | 0       | N/A   |
+| swarm           | 7092   | 212       | 0        | 0         | 3          | 25       | 2500       | 4.6                   | 10              | 0.8945             | 0       | N/A   |
 | PopLDdecay      | 6557   | 57        | 790      | 0         | 0          | 39       | 3          | 19.5                  | 20              | 0.4369             | 1418    | 12    |
-| dawg            | 6106   | 414       | 1170     | 0         | 22         | 89       | 73         | 2.6                   | 12              | 0.8594000000000000 | 63      | N/A   |
+| dawg            | 6106   | 414       | 1170     | 0         | 22         | 89       | 73         | 2.6                   | 12              | 0.8594             | 63      | N/A   |
+| SCIPhI-0.1.7    | 5607   | 298       | 1534     | 2         | 4          | 75       | 137        | 3.0                   | 4               | 0.9448             | 256     | N/A   |
 | cryfa-18.06     | 4924   | 84        | 564      | 5         | 7          | 175      | 277        | 6.8                   | 7               | 0.8682             | 378     | 0     |
 | dna-nn-0.1      | 4768   | 210       | 1307     | 0         | 30         | 65       | 649        | 6.4                   | 22              | 0.923              | 82      | 142   |
 | ngsLD           | 4373   | 113       | 434      | 0         | 0          | 58       | 709        | 8.3                   | 14              | 0.9643             | 69      | 57    |
