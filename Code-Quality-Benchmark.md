@@ -127,6 +127,18 @@ Other tools:
 * **unique rate**: The amount of unique code; a higher amount of code duplication decreases this value. The unique rate is obtained using [lizard](https://github.com/terryyin/lizard).
 * **[kwstyle](https://kitware.github.io/KWStyle/)**: The count of warnings found by the static code style analyzer KWStyle per total LOC. We configure KWStyle using the `KWStyle.xml` file that is delivered with softwipe.
 * **[infer](https://github.com/facebook/infer)**: We weight the warnings found by the static analyzer Infer and use the weighted warnings per LOC rate to calculate a score.
+* **test count**: We try to put the amount of written unit test LOC in relation with the overall LOC count and compute the rate as test_code_loc/overall_loc. At the moment we keep the detection of unit test LOC simple and declare files which have the keyword "test" in their path as test code files.
+
+## Analysis tool versions
+
+For the benchmark we used the following analysis tool versions:
+* **clang** 11.0.0
+* **clang-tidy** 5.0.1
+* **cppcheck** 2.1
+* **lizard** 1.17.7
+* **kwstyle** latest git version
+* **infer** 0.17.0
+
 
 ## Absolute values
 
