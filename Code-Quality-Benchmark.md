@@ -136,7 +136,7 @@ For the benchmark we used the following analysis tool versions:
 * **clang-tidy** 5.0.1
 * **cppcheck** 2.1
 * **lizard** 1.17.7
-* **kwstyle** latest git version
+* **kwstyle** latest git version (25.02.2021)
 * **infer** 0.17.0
 
 
