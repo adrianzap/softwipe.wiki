@@ -54,6 +54,7 @@ All code quality categories use relative scores. For instance, we calculate the 
 | athena-public-version-21.0| 3.9     | 3.4            | 3.1                    | 0.0        | 1.7      | 8.2        | 4.5                   | 2.5             | 0.6    | 9.1     | 8.7   | 0.3        |
 | sumo                | 3.8     | 3.8            | 0.0                    | 1.2        | 6.6      | 9.4        | 8.0                   | 7.4             | 0.0    | 0.5     | N/A   | 0.7        |
 | PopLDdecay          | 3.8     | 3.6            | 9.2                    | 0.0        | 9.6      | 10.0       | 0.1                   | 0.0             | 0.0    | 0.0     | 8.6   | 0.0        |
+| gargammel           | 3.8     | 3.4            | 10.0                   | 0.0        | 8.4      | 6.4        | 0.0                   | 0.1             | 0.9    | 3.4     | 9.1   | 0.0        |
 | mafft-7.475         | 3.7     | 3.0            | 9.3                    | 0.0        | 6.4      | 7.8        | 0.3                   | 0.4             | 0.7    | 6.5     | 4.6   | 0.8        |
 | covid-sim-0.13.0    | 2.8     | 2.6            | 7.5                    | 0.0        | 5.2      | 0.0        | 0.0                   | 0.0             | 7.3    | 0.3     | N/A   | 4.9        |
 | INDELibleV1.03      | 2.5     | 2.3            | 6.1                    | 0.0        | 0.7      | 9.3        | 0.7                   | 0.8             | 6.7    | 0.0     | 0.5   | 0.0        |
@@ -107,6 +108,7 @@ Bioinformatics-related tools:
 * `prequal` detecting non-homologous characters in sets of unaligned homologous sequences [paper](https://academic.oup.com/bioinformatics/article/34/22/3929/5026659)
 * `SCIPhI-0.1.7` mutation detection in tumor cells [github](https://github.com/cbg-ethz/SCIPhI)
 * `UShER` a program that rapidly places new samples onto an existing phylogeny using maximum parsimony [github](https://github.com/yatisht/usher) 
+* `gargammel` "a set of programs aimed at simulating ancient DNA fragments" [github](https://github.com/grenaud/gargammel)
 
 Other tools:
 * `KaHyPar` hypergraph partitioning tool [website](http://kahypar.org)
@@ -185,6 +187,7 @@ For comparability reasons, we provide the absolute values for all results from w
 | dna-nn-0.1      | 4768   | 210       | 574      | 1         | 30         | 85       | 541        | 6.4                   | 22              | 0.923              | 82      | N/A   | 0          |
 | ngsTools/ngsLD  | 4373   | 113       | 236      | 0         | 0          | 65       | 487        | 8.3                   | 14              | 0.9643             | 69      | N/A   | 0          |
 | Seq-Gen-1.3.4   | 3980   | 120       | 237      | 0         | 0          | 70       | 195        | 7.5                   | 12              | 0.9828             | 222     | 19    | 0          |
+| gargammel       | 3444   | 17        | 0        | 0         | 0          | 31       | 357        | 48.7                  | 5               | 0.8183             | 169     | 4     | 0          |
 | crisflash       | 3279   | 84        | 763      | 0         | 0          | 107      | 0          | 7.8                   | 10              | 0.9238             | 128     | 47    | 0          |
 | copmem-0.2      | 3026   | 133       | 4        | 0         | 1          | 40       | 123        | 3.7                   | 6               | 0.8939             | 125     | 48    | 0          |
 | axe-0.3.3       | 2781   | 60        | 94       | 0         | 5          | 53       | 54         | 7.0                   | 3               | 0.9677             | 4       | N/A   | 802        |
