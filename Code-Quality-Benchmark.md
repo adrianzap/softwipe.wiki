@@ -15,6 +15,7 @@ All code quality categories use relative scores. For instance, we calculate the 
 | kahypar             | 7.3     | 7.6            | 6.7                    | 2.4        | 8.0      | N/A        | 9.2                   | 9.6             | 3.3    | 9.1     | N/A   | 10.0       |
 | bindash-1.0         | 7.2     | 6.9            | 8.3                    | 8.8        | 5.8      | 7.1        | 8.7                   | 9.5             | 8.2    | 8.5     | N/A   | 0.0        |
 | ExpansionHunter-4.0.2| 7.2     | 7.3            | 8.7                    | 1.8        | 8.6      | 9.4        | 8.9                   | 9.1             | 0.4    | 7.9     | N/A   | 10.0       |
+| ripser-1.2.1        | 6.9     | 6.7            | 10.0                   | 6.3        | 6.4      | 2.4        | 8.9                   | 9.1             | 8.6    | 9.9     | 7.1   | 0.0        |
 | naf-1.1.0/unnaf     | 6.8     | 7.3            | 9.9                    | 4.0        | 9.8      | 10.0       | 6.9                   | 7.5             | 7.2    | 3.3     | 9.5   | 0.0        |
 | virulign-1.0.1      | 6.8     | 7.0            | 9.1                    | 3.4        | 9.4      | 9.0        | 7.3                   | 5.8             | 7.5    | 9.3     | N/A   | 0.0        |
 | naf-1.1.0/ennaf     | 6.8     | 6.8            | 9.9                    | 10.0       | 9.4      | 10.0       | 7.2                   | 6.7             | 0.0    | 5.2     | 9.0   | 0.0        |
@@ -120,6 +121,7 @@ Other tools:
 * `Eclipse SUMO` traffic simulation package [github](https://github.com/eclipse/sumo)
 * `LLVM OpenMP` [github](https://github.com/llvm/llvm-project/tree/main/openmp)
 * `LLVM Parallel-STL` [github](https://github.com/llvm/llvm-project/tree/main/pstl)
+* `Ripser 1.2.1` "code for the computation of Vietoris–Rips persistence barcodes" [github](https://github.com/Ripser/ripser)
 
 
 ## Scoring categories
@@ -201,6 +203,7 @@ For comparability reasons, we provide the absolute values for all results from w
 | naf-1.1.0/ennaf | 1615   | 73        | 7        | 1         | 78         | 5        | 0          | 5.7                   | 5               | 0.6041             | 60      | 2     | 0          |
 | BGSA-1.0        | 1405   | 30        | 216      | 0         | 0          | 100      | 0          | 5.3                   | 2               | 0.9621             | 7       | 9     | 0          |
 | virulign-1.0.1  | 1149   | 46        | 56       | 0         | 6          | 4        | 33         | 5.6                   | 4               | 0.9464             | 6       | N/A   | 0          |
+| ripser-1.2.1    | 1053   | 105       | 0        | 0         | 10         | 21       | 221        | 2.8                   | 2               | 0.9742             | 1       | 4     | 0          |
 | defor           | 695    | 27        | 602      | 0         | 0          | 15       | 11         | 6.2                   | 2               | 0.9876             | 3       | N/A   | 0          |
 | RepeatsCounter  | 243    | 19        | 30       | 2         | 0          | 4        | 22         | 2.4                   | 0               | 1.0                | 1       | N/A   | 0          |
 
